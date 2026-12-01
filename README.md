@@ -30,25 +30,25 @@ Our team placed **20th among 233 teams** in the Bifrost track. The event drew mo
 #### GitHub Activity
 
 <!-- BEGIN:activity -->
-**Public activity, Sep 9–Dec 1, 2026** · 23 commits, 17 pull requests and 1 review.
+**Public activity, Sep 10–Dec 2, 2026** · 23 commits, 17 pull requests and 1 review.
 
 <details>
 <summary>Weekly contribution counts</summary>
 
 | Week starting | Contributions |
 | --- | ---: |
-| Sep 9 | 0 |
-| Sep 16 | 0 |
-| Sep 23 | 0 |
-| Sep 30 | 13 |
-| Oct 7 | 7 |
-| Oct 14 | 2 |
-| Oct 21 | 2 |
-| Oct 28 | 2 |
-| Nov 4 | 2 |
-| Nov 11 | 5 |
-| Nov 18 | 4 |
-| Nov 25 | 4 |
+| Sep 10 | 0 |
+| Sep 17 | 0 |
+| Sep 24 | 8 |
+| Oct 1 | 5 |
+| Oct 8 | 7 |
+| Oct 15 | 2 |
+| Oct 22 | 4 |
+| Oct 29 | 0 |
+| Nov 5 | 2 |
+| Nov 12 | 5 |
+| Nov 19 | 6 |
+| Nov 26 | 2 |
 
 </details>
 <!-- END:activity -->
