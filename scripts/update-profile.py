@@ -43,7 +43,11 @@ def github(fields, declaration="", arguments=None):
 
 
 def public(repository):
-    return not repository["isPrivate"] and repository["nameWithOwner"].casefold() not in OMIT
+    return (
+        not repository["isPrivate"]
+        and repository["nameWithOwner"].casefold() not in OMIT
+        and not re.fullmatch(r"pok[eé][-_]?folio", repository["nameWithOwner"].rsplit("/", 1)[-1], re.I)
+    )
 
 
 def activity(first, now):
@@ -103,8 +107,7 @@ def projects():
         nodes { name nameWithOwner description isPrivate isArchived }
     }""")["repositories"]["nodes"]
     eligible = [repo for repo in repos if public(repo) and not repo["isArchived"]]
-    pokefolio = next((repo for repo in eligible if re.fullmatch(r"poke[-_]?folio", repo["name"], re.I)), None)
-    return [repo for repo in eligible if repo != pokefolio][:3], pokefolio
+    return eligible[:3]
 
 
 def render_svg(path, repos):
@@ -113,17 +116,17 @@ def render_svg(path, repos):
     root = ET.parse(path, parser=parser).getroot()
     elements = {node.get("id"): node for node in root.iter() if node.get("id")}
     shift = 53 * len(repos)
-    root.set("viewBox", f"0 0 1200 {1106 + shift}")
-    root.set("height", str(1106 + shift))
-    elements["background"].set("height", str(1106 + shift))
+    root.set("viewBox", f"0 0 1200 {1053 + shift}")
+    root.set("height", str(1053 + shift))
+    elements["background"].set("height", str(1053 + shift))
     for name in ("projects-clip", "projects-paper", "projects-grain"):
-        elements[name].set("height", str(365 + shift))
+        elements[name].set("height", str(312 + shift))
     elements["route-map"].set("transform", f"translate(0 {shift})")
     board = elements["recent-projects"]
     for child in list(board):
         board.remove(child)
     for index, repo in enumerate(repos):
-        y = 797 + 53 * index
+        y = 744 + 53 * index
         ET.SubElement(board, f"{{{SVG}}}path", {"d": f"M100 {y - 37}h1000", "stroke": "#d3c9b7"})
         title = ET.SubElement(board, f"{{{SVG}}}text", {"x": "100", "y": str(y), "font-weight": "700"})
         title.text = shorten(repo["name"], 23)
@@ -142,7 +145,7 @@ def markdown_text(value):
     return re.sub(r"([\\`*_[\]~|!])", r"\\\1", escape(" ".join(value.split()), quote=False))
 
 
-def render_readme(text, repos, pokefolio, first, last, weeks, totals):
+def render_readme(text, repos, first, last, weeks, totals):
     def insert(name, content):
         return re.sub(
             rf"(<!-- BEGIN:{name} -->\n).*?(<!-- END:{name} -->)",
@@ -158,16 +161,6 @@ def render_readme(text, repos, pokefolio, first, last, weeks, totals):
         lines.append(line + (f" · {markdown_text(description)}" if description else ""))
     text = insert("recent-projects", ("\n" + "\n".join(lines) + "\n\n") if lines else "")
 
-    def poke_link(match):
-        title = "**Pokéfolio**"
-        if pokefolio:
-            title = f'[{title}](https://github.com/{pokefolio["nameWithOwner"]})'
-        return "- " + title + match[1]
-
-    text = re.sub(
-        r"^- (?:\[\*\*Pokéfolio\*\*\]\(https://github\.com/[^)]+\)|\*\*Pokéfolio\*\*)( · .*)$",
-        poke_link, text, count=1, flags=re.M,
-    )
     labels = [f"{totals[key]} {names[totals[key] != 1]}" for key, names in ACTIVITY.items() if totals[key]]
     summary = ", ".join(labels[:-1]) + (" and " if len(labels) > 1 else "") + (labels[-1] if labels else "0 contributions")
     start = f"{first:%b} {first.day}" + (f", {first.year}" if first.year != last.year else "")
@@ -195,11 +188,11 @@ def main():
     last = now.date()
     first = last - timedelta(days=83)
     weeks, totals = activity(first, now)
-    repos, pokefolio = projects()
+    repos = projects()
     image = ROOT / "assets/airport-tickets.svg"
     readme = ROOT / "README.md"
     updated_svg = render_svg(image, repos)
-    updated_readme = render_readme(readme.read_text(encoding="utf-8"), repos, pokefolio, first, last, weeks, totals)
+    updated_readme = render_readme(readme.read_text(encoding="utf-8"), repos, first, last, weeks, totals)
     image.write_text(updated_svg, encoding="utf-8", newline="\n")
     readme.write_text(updated_readme, encoding="utf-8", newline="\n")
 

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1106" width="1200" height="1106" role="img" aria-labelledby="profile-title profile-desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1053" width="1200" height="1053" role="img" aria-labelledby="profile-title profile-desc">
   <title id="profile-title">Krystelle M. Eledia’s boarding pass, projects, and route map</title>
-  <desc id="profile-desc">Krystelle M. Eledia’s route from Assay Research to Pokéfolio. The project board highlights Assay Research’s 20th-place finish among 233 teams in the Bifrost track of the Global AI Hackathon 2026. The route map connects milestones from AsikaGo, Assay Research, and Pokéfolio.</desc>
+  <desc id="profile-desc">Krystelle M. Eledia’s route from Assay Research to Portfolio, which is in development. The project board highlights Assay Research’s 20th-place finish among 233 teams in the Bifrost track of the Global AI Hackathon 2026. The route map connects milestones from AsikaGo and Assay Research.</desc>
   <defs>
     <filter id="bp-stock" x="0" y="0" width="100%" height="100%">
       <feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="3" seed="23" result="n" />
@@ -10,7 +10,7 @@
       <rect x="72" y="44" width="1056" height="332" rx="10" />
     </clipPath>
   </defs>
-  <rect id="background" width="1200" height="1106" fill="#191d24" />
+  <rect id="background" width="1200" height="1053" fill="#191d24" />
   <!-- ticket -->
   <rect x="72" y="44" width="1056" height="332" rx="10" fill="#f7f3e9" />
   <!-- header band -->
@@ -33,15 +33,15 @@
   </g>
   <path d="M362 262 L340 250 L346 262 L340 274 Z" fill="#c8402a" />
   <text x="392" y="222" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9" fill="#8a8272" letter-spacing="3">TO</text>
-  <text x="392" y="278" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="52" font-weight="800" fill="#141821">PKF</text>
-  <text x="392" y="300" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10" fill="#6b6559">Pokéfolio</text>
+  <text x="392" y="278" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="52" font-weight="800" fill="#141821">PFL</text>
+  <text x="392" y="300" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10" fill="#6b6559">Portfolio</text>
   <!-- field strip -->
   <line x1="100" y1="322" x2="812" y2="322" stroke="#ddd6c6" />
   <g font-family="ui-monospace, Menlo, Consolas, monospace">
     <text x="100" y="342" font-size="9" fill="#8a8272" letter-spacing="2.5">FLIGHT</text>
     <text x="100" y="362" font-size="15" font-weight="700" fill="#141821">KME 01</text>
     <text x="244" y="342" font-size="9" fill="#8a8272" letter-spacing="2.5">GATE</text>
-    <text x="244" y="362" font-size="15" font-weight="700" fill="#141821">PKF</text>
+    <text x="244" y="362" font-size="15" font-weight="700" fill="#141821">PFL</text>
     <text x="388" y="342" font-size="9" fill="#8a8272" letter-spacing="2.5">SEAT</text>
     <text x="388" y="362" font-size="15" font-weight="700" fill="#141821">1A</text>
     <text x="532" y="342" font-size="9" fill="#8a8272" letter-spacing="2.5">PROFILE</text>
@@ -56,7 +56,7 @@
   <!-- stub -->
   <text x="888" y="134" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9" fill="#8a8272" letter-spacing="3">PASSENGER</text>
   <text x="888" y="156" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14" font-weight="700" fill="#141821">KRYSTELLE M. ELEDIA</text>
-  <text x="888" y="184" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9" fill="#8a8272" letter-spacing="3">ASY → PKF · SEAT 1A</text>
+  <text x="888" y="184" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9" fill="#8a8272" letter-spacing="3">ASY → PFL · SEAT 1A</text>
   <!-- barcode: drawn from a fixed bit pattern, so it is a graphic, not a claim -->
   <g fill="#141821">
     <rect x="888" y="206" width="3" height="96" />
@@ -103,14 +103,14 @@
   <rect x="72" y="44" width="1056" height="332" rx="10" filter="url(#bp-stock)" opacity="0.5" />
   <defs>
     <clipPath id="projects-card">
-      <rect id="projects-clip" x="72" y="398" width="1056" height="365" rx="10" />
+      <rect id="projects-clip" x="72" y="398" width="1056" height="312" rx="10" />
     </clipPath>
     <clipPath id="route-card">
-      <rect x="72" y="785" width="1056" height="277" rx="10" />
+      <rect x="72" y="732" width="1056" height="277" rx="10" />
     </clipPath>
   </defs>
   <g clip-path="url(#projects-card)">
-    <rect id="projects-paper" x="72" y="398" width="1056" height="365" fill="#f7f3e9" />
+    <rect id="projects-paper" x="72" y="398" width="1056" height="312" fill="#f7f3e9" />
     <rect x="100" y="503" width="1000" height="109" fill="#ece3d1" />
     <path d="M100 503v109" stroke="#c8402a" stroke-width="3" />
     <path d="M72 398h1056v58H72z" fill="#12233d" />
@@ -125,48 +125,44 @@
       <g font-size="20" fill="#141821">
         <g font-weight="700">
           <text x="115" y="533">Assay Research</text>
-          <text x="100" y="638">Pokéfolio</text>
-          <text x="100" y="691">AsikaGo</text>
-          <text x="100" y="744">EMMA</text>
+          <text x="100" y="638">AsikaGo</text>
+          <text x="100" y="691">EMMA</text>
         </g>
         <text x="395" y="533">Compares AI research agents using repeatable tests</text>
-        <text x="395" y="691">Guides business registration in Pasig City</text>
-        <text x="395" y="744">Helps teams track and manage emergency incidents</text>
+        <text x="395" y="638">Guides business registration in Pasig City</text>
+        <text x="395" y="691">Helps teams track and manage emergency incidents</text>
       </g>
       <text x="115" y="569" fill="#a53223" font-size="20" font-weight="700">20TH OF 233 TEAMS</text>
       <text x="395" y="567" fill="#141821" font-size="16" font-weight="700">BIFROST TRACK · GLOBAL AI HACKATHON 2026</text>
       <text x="395" y="589" fill="#574f40" font-size="15">3,600+ participants across the hackathon</text>
     </g>
-    <path d="M100 503h1000 M100 654h1000 M100 707h1000" stroke="#d3c9b7" />
+    <path d="M100 503h1000 M100 654h1000" stroke="#d3c9b7" />
     <g id="recent-projects" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="20" fill="#141821" />
-    <rect id="projects-grain" x="72" y="398" width="1056" height="365" filter="url(#bp-stock)" opacity="0.5" />
+    <rect id="projects-grain" x="72" y="398" width="1056" height="312" filter="url(#bp-stock)" opacity="0.5" />
   </g>
   <g id="route-map" transform="translate(0 0)" clip-path="url(#route-card)">
-    <rect x="72" y="785" width="1056" height="277" fill="#f7f3e9" />
-    <path d="M72 785h1056v58H72z" fill="#12233d" />
-    <text x="100" y="822" fill="#f7f3e9" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="18" font-weight="700" letter-spacing="4">ROUTE MAP</text>
-    <path d="M250 897h700" stroke="#a53223" stroke-width="2" stroke-dasharray="6 6" />
+    <rect x="72" y="732" width="1056" height="277" fill="#f7f3e9" />
+    <path d="M72 732h1056v58H72z" fill="#12233d" />
+    <text x="100" y="769" fill="#f7f3e9" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="18" font-weight="700" letter-spacing="4">ROUTE MAP</text>
+    <path d="M350 844h500" stroke="#a53223" stroke-width="2" stroke-dasharray="6 6" />
     <g stroke="#a53223" stroke-width="3">
-      <circle cx="250" cy="897" r="8" fill="#a53223" />
-      <circle cx="600" cy="897" r="8" fill="#a53223" />
-      <circle cx="950" cy="897" r="8" fill="#f7f3e9" />
+      <circle cx="350" cy="844" r="8" fill="#a53223" />
+      <circle cx="850" cy="844" r="8" fill="#a53223" />
     </g>
     <g text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace">
       <g fill="#574f40" font-weight="700" font-size="17" letter-spacing="2">
-        <text x="250" y="936">OCTOBER 2026</text>
-        <text x="600" y="936">NOVEMBER 2026</text>
-        <text x="950" y="936">IN DEVELOPMENT</text>
+        <text x="350" y="883">OCTOBER 2026</text>
+        <text x="850" y="883">NOVEMBER 2026</text>
       </g>
       <g fill="#12233d" font-size="29" font-weight="700">
-        <text x="250" y="978">AsikaGo</text>
-        <text x="600" y="978">Assay Research</text>
-        <text x="950" y="978">Pokéfolio</text>
+        <text x="350" y="925">AsikaGo</text>
+        <text x="850" y="925">Assay Research</text>
       </g>
       <g fill="#574f40" font-size="19">
-        <text x="250" y="1017">Registration roadmap</text>
-        <text x="600" y="1017">20th in the Bifrost track</text>
+        <text x="350" y="964">Registration roadmap</text>
+        <text x="850" y="964">20th in the Bifrost track</text>
       </g>
     </g>
-    <rect x="72" y="785" width="1056" height="277" filter="url(#bp-stock)" opacity="0.5" />
+    <rect x="72" y="732" width="1056" height="277" filter="url(#bp-stock)" opacity="0.5" />
   </g>
 </svg>

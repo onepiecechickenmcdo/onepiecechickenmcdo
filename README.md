@@ -1,10 +1,9 @@
 <p align="center">
-  <img src="./assets/airport-tickets.svg" alt="Krystelle M. Eledia’s boarding pass, project board, and contribution route map from AsikaGo through Assay Research to Pokéfolio" width="100%">
+  <img src="./assets/airport-tickets.svg" alt="Krystelle M. Eledia’s boarding pass from Assay Research to Portfolio, project board, and contribution route map featuring AsikaGo and Assay Research" width="100%">
 </p>
 
 ## Current Focus
 
-- Build out Pokéfolio, my Pokémon-inspired portfolio.
 - Deepen my experience in backend engineering and AI agent evaluation.
 - Explore an idea for a healthcare software project.
 
@@ -24,7 +23,6 @@ Our team placed **20th among 233 teams** in the Bifrost track. The event drew mo
 
 1. **October 2026 · AsikaGo.** [Helped build the roadmap engine](https://github.com/HeyJudo/AsikaGo/pull/36) that guides small-business registrations in Pasig City.
 2. **November 2026 · Assay Research.** Helped build a platform for evaluating AI research agents. [View the project](https://github.com/HeyJudo/Assay-research).
-3. **In development · Pokéfolio.** A portfolio with a Pokémon-inspired design.
 
 #### GitHub Activity
 
