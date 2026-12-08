@@ -11,7 +11,6 @@
 ## Projects
 
 - [**Assay Research**](https://github.com/HeyJudo/Assay-research) · Compares AI research agents using repeatable tests.
-- **Pokéfolio** · My portfolio, with a Pokémon-inspired design.
 - [**AsikaGo**](https://github.com/HeyJudo/AsikaGo) · Guides small-business owners through registration in Pasig City.
 - [**EMMA**](https://github.com/ppgabe/emma) · Helps teams track and manage emergency incidents.
 <!-- BEGIN:recent-projects -->
