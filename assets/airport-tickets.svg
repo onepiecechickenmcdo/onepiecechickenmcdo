@@ -130,7 +130,6 @@
           <text x="100" y="744">EMMA</text>
         </g>
         <text x="395" y="533">Compares AI research agents using repeatable tests</text>
-        <text x="395" y="638">My portfolio, with a Pokémon-inspired design</text>
         <text x="395" y="691">Guides business registration in Pasig City</text>
         <text x="395" y="744">Helps teams track and manage emergency incidents</text>
       </g>
@@ -166,7 +165,6 @@
       <g fill="#574f40" font-size="19">
         <text x="250" y="1017">Registration roadmap</text>
         <text x="600" y="1017">20th in the Bifrost track</text>
-        <text x="950" y="1017">Pokémon-inspired portfolio</text>
       </g>
     </g>
     <rect x="72" y="785" width="1056" height="277" filter="url(#bp-stock)" opacity="0.5" />
