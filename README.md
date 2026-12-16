@@ -13,6 +13,10 @@
 - [**AsikaGo**](https://github.com/HeyJudo/AsikaGo) · Guides small-business owners through registration in Pasig City.
 - [**EMMA**](https://github.com/ppgabe/emma) · Helps teams track and manage emergency incidents.
 <!-- BEGIN:recent-projects -->
+
+- [**kei-portfolio**](https://github.com/onepiecechickenmcdo/kei-portfolio)
+- [**KeiFolio**](https://github.com/onepiecechickenmcdo/KeiFolio) · Welcome to my island\!
+
 <!-- END:recent-projects -->
 
 ### Assay Research at the Global AI Hackathon 2026
@@ -27,25 +31,25 @@ Our team placed **20th among 233 teams** in the Bifrost track. The event drew mo
 #### GitHub Activity
 
 <!-- BEGIN:activity -->
-**Public activity, Sep 23–Dec 15, 2026** · 25 commits, 18 pull requests and 1 review.
+**Public activity, Sep 24–Dec 16, 2026** · 49 commits, 22 pull requests and 1 review.
 
 <details>
 <summary>Weekly contribution counts</summary>
 
 | Week starting | Contributions |
 | --- | ---: |
-| Sep 23 | 0 |
-| Sep 30 | 13 |
-| Oct 7 | 7 |
-| Oct 14 | 2 |
-| Oct 21 | 2 |
-| Oct 28 | 2 |
-| Nov 4 | 2 |
-| Nov 11 | 5 |
-| Nov 18 | 4 |
-| Nov 25 | 4 |
-| Dec 2 | 2 |
-| Dec 9 | 1 |
+| Sep 24 | 8 |
+| Oct 1 | 5 |
+| Oct 8 | 7 |
+| Oct 15 | 2 |
+| Oct 22 | 4 |
+| Oct 29 | 0 |
+| Nov 5 | 2 |
+| Nov 12 | 5 |
+| Nov 19 | 6 |
+| Nov 26 | 2 |
+| Dec 3 | 3 |
+| Dec 10 | 28 |
 
 </details>
 <!-- END:activity -->

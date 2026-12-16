@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1053" width="1200" height="1053" role="img" aria-labelledby="profile-title profile-desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1159" width="1200" height="1159" role="img" aria-labelledby="profile-title profile-desc">
   <title id="profile-title">Krystelle M. Eledia’s boarding pass, projects, and route map</title>
   <desc id="profile-desc">Krystelle M. Eledia’s route from Assay Research to Portfolio, which is in development. The project board highlights Assay Research’s 20th-place finish among 233 teams in the Bifrost track of the Global AI Hackathon 2026. The route map connects milestones from AsikaGo and Assay Research.</desc>
   <defs>
@@ -10,7 +10,7 @@
       <rect x="72" y="44" width="1056" height="332" rx="10" />
     </clipPath>
   </defs>
-  <rect id="background" width="1200" height="1053" fill="#191d24" />
+  <rect id="background" width="1200" height="1159" fill="#191d24" />
   <!-- ticket -->
   <rect x="72" y="44" width="1056" height="332" rx="10" fill="#f7f3e9" />
   <!-- header band -->
@@ -103,14 +103,14 @@
   <rect x="72" y="44" width="1056" height="332" rx="10" filter="url(#bp-stock)" opacity="0.5" />
   <defs>
     <clipPath id="projects-card">
-      <rect id="projects-clip" x="72" y="398" width="1056" height="312" rx="10" />
+      <rect id="projects-clip" x="72" y="398" width="1056" height="418" rx="10" />
     </clipPath>
     <clipPath id="route-card">
       <rect x="72" y="732" width="1056" height="277" rx="10" />
     </clipPath>
   </defs>
   <g clip-path="url(#projects-card)">
-    <rect id="projects-paper" x="72" y="398" width="1056" height="312" fill="#f7f3e9" />
+    <rect id="projects-paper" x="72" y="398" width="1056" height="418" fill="#f7f3e9" />
     <rect x="100" y="503" width="1000" height="109" fill="#ece3d1" />
     <path d="M100 503v109" stroke="#c8402a" stroke-width="3" />
     <path d="M72 398h1056v58H72z" fill="#12233d" />
@@ -137,10 +137,17 @@
       <text x="395" y="589" fill="#574f40" font-size="15">3,600+ participants across the hackathon</text>
     </g>
     <path d="M100 503h1000 M100 654h1000" stroke="#d3c9b7" />
-    <g id="recent-projects" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="20" fill="#141821" />
-    <rect id="projects-grain" x="72" y="398" width="1056" height="312" filter="url(#bp-stock)" opacity="0.5" />
+    <g id="recent-projects" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="20" fill="#141821">
+      <path d="M100 707h1000" stroke="#d3c9b7" />
+      <text x="100" y="744" font-weight="700">kei-portfolio</text>
+      <text x="395" y="744">Public repository</text>
+      <path d="M100 760h1000" stroke="#d3c9b7" />
+      <text x="100" y="797" font-weight="700">KeiFolio</text>
+      <text x="395" y="797">Welcome to my island!</text>
+    </g>
+    <rect id="projects-grain" x="72" y="398" width="1056" height="418" filter="url(#bp-stock)" opacity="0.5" />
   </g>
-  <g id="route-map" transform="translate(0 0)" clip-path="url(#route-card)">
+  <g id="route-map" transform="translate(0 106)" clip-path="url(#route-card)">
     <rect x="72" y="732" width="1056" height="277" fill="#f7f3e9" />
     <path d="M72 732h1056v58H72z" fill="#12233d" />
     <text x="100" y="769" fill="#f7f3e9" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="18" font-weight="700" letter-spacing="4">ROUTE MAP</text>
