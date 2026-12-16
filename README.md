@@ -14,7 +14,6 @@
 - [**EMMA**](https://github.com/ppgabe/emma) · Helps teams track and manage emergency incidents.
 <!-- BEGIN:recent-projects -->
 
-- [**kei-portfolio**](https://github.com/onepiecechickenmcdo/kei-portfolio)
 - [**KeiFolio**](https://github.com/onepiecechickenmcdo/KeiFolio) · Welcome to my island\!
 
 <!-- END:recent-projects -->
@@ -31,7 +30,7 @@ Our team placed **20th among 233 teams** in the Bifrost track. The event drew mo
 #### GitHub Activity
 
 <!-- BEGIN:activity -->
-**Public activity, Sep 24–Dec 16, 2026** · 49 commits, 22 pull requests and 1 review.
+**Public activity, Sep 24–Dec 16, 2026** · 54 commits, 23 pull requests and 1 review.
 
 <details>
 <summary>Weekly contribution counts</summary>
@@ -49,7 +48,7 @@ Our team placed **20th among 233 teams** in the Bifrost track. The event drew mo
 | Nov 19 | 6 |
 | Nov 26 | 2 |
 | Dec 3 | 3 |
-| Dec 10 | 28 |
+| Dec 10 | 34 |
 
 </details>
 <!-- END:activity -->
